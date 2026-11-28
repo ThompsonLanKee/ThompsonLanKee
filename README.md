@@ -193,7 +193,7 @@
 | 💬 Communication            | High                 | 🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜ |
 | 🔥 Self-Motivation          | Normal               | 🟨🟨🟨🟨🟨⬜⬜⬜⬜⬜ |
 | ⚖️ Decisiveness             | Strong               | 🟦🟦🟦🟦🟦🟦🟦⬜⬜⬜ |
-| 🌿 Flexibility              | Strong               | 🟦🟦🟦🟦🟦🟦⬜⬜⬜⬜ |
+| 🌿 Flexibility              | High                 | 🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜ |
 | 🧩 Responsibility           | High                 | 🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜ |
 | 🤝 Teamwork                 | Strong               | 🟦🟦🟦🟦🟦🟦🟦⬜⬜⬜ |
 | 🧠 Problem-solving          | Normal               | 🟨🟨🟨🟨🟨⬜⬜⬜⬜⬜ |
