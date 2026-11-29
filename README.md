@@ -8,7 +8,7 @@
   - Specialties: SAP BASIS, system administration, dashboards, and report design
 
   ![SAP](https://img.shields.io/badge/SAP-BASIS-0FA6E9?style=for-the-badge&logo=sap&logoColor=white)
-  ![Acumatica](https://img.shields.io/badge/Acumatica-SystemAdministration-F15A24?style=for-the-badge)
+  ![Acumatica](https://img.shields.io/badge/Acumatica-System%20Administration-F15A24?style=for-the-badge)
   ![CUSCEN](https://img.shields.io/badge/CUSCEN-Dashboard&ReportDesigner-2E7D32?style=for-the-badge)
 
 - 🌱 I’m currently learning: **Roblox Studio for Game Engine | JavaScript for Modern Framework Express.js & Next.js**
