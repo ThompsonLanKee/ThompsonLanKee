@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=36BCF7&center=true&vCenter=true&width=900&lines=Hi+there+%F0%9F%91%8B%2C+I'm+Aung+Phyo+Paing+(Thompson+LanKee);A+passionate+Burmese+software+developer" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=#13ec15&center=true&vCenter=true&width=900&lines=Hi+there+%F0%9F%91%8B%2C+I'm+Aung+Phyo+Paing+(Thompson+LanKee);A+passionate+Burmese+software+developer" alt="Typing animation" />
 </p>
 
 ---
