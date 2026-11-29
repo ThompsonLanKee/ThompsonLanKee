@@ -1,6 +1,6 @@
 
 
-<h1 align="center">Hi there 👋, I'm Aung Phyo Paing (Thompson LanKee) </h1>
+<h1 align="center">Hi there 👋, I'm Aung Phyo Paing (Thompson) </h1>
 <h3 align="center">A passionate burmese software developer</h3>
 
 </p>
