@@ -7,7 +7,6 @@
 - 🔭 Working with SAP, Acumatica, and CUSCEN ERP — specializing in SAP BASIS, dashboards, and report design.
 
 ![SAP](https://img.shields.io/badge/SAP-ERP-0FA6E9?style=for-the-badge&logo=sap&logoColor=white)
-![SAP](https://img.shields.io/badge/SAP-ERP-0FA6E9?style=for-the-badge&logo=sap&logoColor=white)
 ![Acumatica](https://img.shields.io/badge/Acumatica-ERP-F15A24?style=for-the-badge)
 ![CUSCEN](https://img.shields.io/badge/CUSCEN-ERP-2E7D32?style=for-the-badge)
 - 🌱 I’m currently learning: **Roblox Studio for Game Engine | JavaScript for Modern Framework Express.Js & Next.Js**
