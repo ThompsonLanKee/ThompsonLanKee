@@ -13,7 +13,6 @@
 
 - 🌱 I’m currently learning: **Roblox Studio for Game Engine | JavaScript for Modern Framework Express.js & Next.js**
 - 🔮 Future learning: **Odoo for ERP Business Software Application**
- ![Learning Odoo](https://img.shields.io/badge/Learning-Odoo-714B67?style=for-the-badge)
 - 👯 I’m looking to collaborate on: **Open-source projects**
 - 🤝 I’m looking for help with: **Analysis & Development**
 - 💬 Ask me about: **Web development, Java, Angular, Relational Database and more**
