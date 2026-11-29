@@ -11,11 +11,9 @@
   ![Acumatica](https://img.shields.io/badge/Acumatica-ERP-F15A24?style=for-the-badge)
   ![CUSCEN](https://img.shields.io/badge/CUSCEN-ERP-2E7D32?style=for-the-badge)
 
-- 📚 Currently learning: Roblox Studio, JavaScript, Express.js, Next.js, and Odoo
-  ![Learning Odoo](https://img.shields.io/badge/Learning-Odoo-714B67?style=for-the-badge)
-
-- 🌱 I’m currently learning: **Roblox Studio for Game Engine | JavaScript for Modern Framework Express.Js & Next.Js**
+- 🌱 I’m currently learning: **Roblox Studio for Game Engine | JavaScript for Modern Framework Express.js & Next.js**
 - 🔮 Future learning: **Odoo for ERP Business Software Application**
+-  ![Learning Odoo](https://img.shields.io/badge/Learning-Odoo-714B67?style=for-the-badge)
 - 👯 I’m looking to collaborate on: **Open-source projects**
 - 🤝 I’m looking for help with: **Analysis & Development**
 - 💬 Ask me about: **Web development, Java, Angular, Relational Database and more**
