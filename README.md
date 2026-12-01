@@ -200,7 +200,7 @@
 | 🧩 Responsibility           | High                 | 🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜ |
 | 🤝 Teamwork                 | Strong               | 🟦🟦🟦🟦🟦🟦🟦⬜⬜⬜ |
 | 🧠 Problem-solving          | Normal               | 🟨🟨🟨🟨🟨⬜⬜⬜⬜⬜ |
-| ⏱️ Work Under Pressure      | Low                  | 🟥🟥⬜⬜⬜⬜⬜⬜⬜⬜ |
+| ⏱️ Work Under Pressure      | Low                  | 🟥⬜⬜⬜⬜⬜⬜⬜⬜⬜ |
 | 📆 Time Management          | Strong               | 🟦🟦🟦🟦🟦🟦🟦⬜⬜⬜ |
 | 🎯 Attention to Detail      | Strong               | 🟦🟦🟦🟦🟦🟦🟦⬜⬜⬜ |
 | 🧩 Creativity & Innovation  | High                 | 🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜ |
