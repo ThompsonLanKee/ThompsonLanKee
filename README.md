@@ -184,7 +184,7 @@
 
 
 
-🧠 Other Soft Skills & Abilities
+🧠 Other Soft Skill & Abilities
 | Skill                       | Level Status       | Proficiency Bar     |
 | --------------------------- | ------------ | -------------------- |
 | 🗣️ English                 | Intermediate          | 🟧🟧🟧🟧⬜⬜⬜⬜⬜⬜ |
