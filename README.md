@@ -183,6 +183,7 @@
   <img src="https://img.shields.io/badge/Lego-FC0C0C?style=for-the-badge" />
 </p>
 
+[![committers.top badge](https://user-badge.committers.top/myanmar/ThompsonLanKee.svg)](https://user-badge.committers.top/myanmar/ThompsonLanKee)
 
 
 🧠 Other Soft Skill & Abilities
