@@ -105,7 +105,7 @@
 </p>
 
 
-🌐 Web / Application Servers
+🌐 Web / Application Server
 <p>
   
   <img src="https://img.shields.io/badge/Apache%20Tomcat-F8DC75?style=for-the-badge&logo=apachetomcat&logoColor=black" />
