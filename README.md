@@ -5,7 +5,7 @@
 ---
 
 - 🛠️ ERP systems I work with: SAP, Acumatica, and CUSCEN
-  - Specialties: SAP BASIS, system administration, dashboards, and report designer
+  - Specialties: SAP BASIS, system administration, dashboards, and report design
 
   ![SAP](https://img.shields.io/badge/SAP-BASIS-0FA6E9?style=for-the-badge&logo=sap&logoColor=white)
   ![Acumatica](https://img.shields.io/badge/Acumatica-System%20Administration-F15A24?style=for-the-badge)
