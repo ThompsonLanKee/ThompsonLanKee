@@ -1,4 +1,4 @@
-<p align="center">
+<img width="1097" height="658" alt="image" src="https://github.com/user-attachments/assets/faec73c2-55cc-4327-b971-3be7e45c1c6f" /><p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=13ec15&center=true&vCenter=true&width=900&lines=Hi+there+%F0%9F%91%8B%2C+I'm+Aung+Phyo+Paing+(Thompson+LanKee);A+passionate+Burmese+software+developer" alt="Typing animation" />
 </p>
 
@@ -244,7 +244,7 @@
 ## 🔥 GitHub Streak
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ThompsonLanKee&theme=tokyonight" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=eimyatkyawzin-dev&theme=tokyonight" />
 </p>
 
 ---
