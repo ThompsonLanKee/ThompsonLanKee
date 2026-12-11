@@ -221,20 +221,20 @@
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=eimyatkyawzin-dev&theme=tokyonight" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=eimyatkyawzin-dev&theme=tokyonight" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ThompsonLanKee&theme=tokyonight" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ThompsonLanKee&theme=tokyonight" />
 </p>
 
 
 <div align="center">
   <img
     height="165"
-    src="https://github-readme-stats.vercel.app/api?username=eimyatkyawzin-dev&show_icons=true&theme=tokyonight&hide_border=true"
+    src="https://github-readme-stats.vercel.app/api?username=ThompsonLanKee&show_icons=true&theme=tokyonight&hide_border=true"
     alt="GitHub stats"
   />
    <img
     height="165"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=eimyatkyawzin-dev&layout=compact&theme=tokyonight&hide_border=true"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ThompsonLanKee&layout=compact&theme=tokyonight&hide_border=true"
     alt="Most-used languages"
   />
  
@@ -244,7 +244,7 @@
 ## 🔥 GitHub Streak
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=eimyatkyawzin-dev&theme=tokyonight" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ThompsonLanKee&theme=tokyonight" />
 </p>
 
 ---
