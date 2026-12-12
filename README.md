@@ -183,7 +183,7 @@
   <img src="https://img.shields.io/badge/Lego-FC0C0C?style=for-the-badge" />
 </p>
 
-
+.
 
 🧠 Other Soft Skill & Abilities
 | Skill                       | Level Status       | Proficiency Bar     |
