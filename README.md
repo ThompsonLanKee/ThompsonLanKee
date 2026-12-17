@@ -19,7 +19,7 @@
 - 📫 How to reach me: **thompsonlankee@gmail.com**
 - ⚡ Fun fact: **I love mocha and building cool web and desktop apps! ☕🍫**
 
----
+----
 
 🧠 Programming Languages
 <p> 
